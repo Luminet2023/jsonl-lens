@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JSONL Lens</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>JSONL Lens</h1>
+    <label class="drop"><input id="file" type="file" accept=".jsonl,.log,.txt">选择 JSONL 文件</label>
+    <input id="query" placeholder="搜索字段和值">
+    <section id="fields"></section>
+    <pre id="output"></pre>
+    <button id="export">导出当前结果</button>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
